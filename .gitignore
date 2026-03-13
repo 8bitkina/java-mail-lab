@@ -1,0 +1,14 @@
+# Compiled files
+*.class
+target/
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+# OS files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+application.properties
